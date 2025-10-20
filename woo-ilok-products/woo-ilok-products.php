@@ -1,13 +1,13 @@
 <?php
 /**
  * Plugin Name: WooCommerce iLok Products
- * Plugin URI: https://github.com/example/woo-ilok-products
+ * Plugin URI: https://github.com/neyrinckaudio/woo-ilok-products
  * Description: Extend WooCommerce product configuration to support iLok licensing metadata for digital audio software products.
  * Version: 1.0.0
- * Author: Your Name
- * Author URI: https://example.com
- * License: GPL v2 or later
- * License URI: https://www.gnu.org/licenses/gpl-2.0.html
+ * Author: Neyrinck
+ * Author URI: https://neyrinck.com
+ * License: MIT
+ * License URI: https://opensource.org/licenses/MIT
  * Requires at least: 5.0
  * Tested up to: 6.6
  * Requires PHP: 7.4
